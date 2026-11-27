@@ -1,4 +1,16 @@
-# 👨‍💻 Juan David Gómez
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&colorA=7AA2F7&colorB=BB9AF7&height=200&section=header&text=Juan%20David%20G%C3%B3mez&fontSize=56&fontColor=C0CAF5&animation=fadeIn" alt="header" />
+
+<a href="https://github.com/JuanGomez507">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&background=1A1B26&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+de+Software;Desarrollador+apasionado;Impactar+con+c%C3%B3digo+de+calidad" alt="Typing SVG" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 Juan David Gómez
 
 > Estudiante de **Ingeniería de Software** | Desarrollador apasionado | Amante de resolver problemas complejos
 
@@ -48,9 +60,15 @@ Soy un estudiante de la **Universidad Autónoma de Manizales (UAM)** en Colombia
 
 <div align="center">
 
-![GitHub Stats](https://readme-stats-fast.vercel.app/api?username=JuanGomez507&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=JuanGomez507&show_icons=true&hide_border=true&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&bg_color=1A1B26&border_color=2AC3DE" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=JuanGomez507&theme=dark&currStreakNum=7AA2F7&sideNums=C0CAF5&currStreakLabel=BB9AF7&sideLabels=BB9AF7&dates=2AC3DE&fire=F7768E" alt="GitHub Streak" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JuanGomez507&theme=tokyonight&hide_border=true)
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg" />
+  <img src="dist/github-contribution-grid-snake.svg" alt="Snake de contribuciones" />
+</picture>
 
 </div>
 
@@ -112,7 +130,7 @@ Creo en escribir código limpio, documentado y mantenible. Aprendo algo nuevo ca
 
 ### 🌱 Creciendo Cada Día
 
-[![](https://img.shields.io/badge/Visitando-Mi%20Perfil-blue?style=flat-square)](https://github.com/JuanGomez507)
+[![](https://img.shields.io/badge/Visitando-Mi%20Perfil-7AA2F7?style=flat-square&labelColor=1A1B26)](https://github.com/JuanGomez507)
 
 **Si mis proyectos te interesan, ¡no dudes en dejar una ⭐!**
 
